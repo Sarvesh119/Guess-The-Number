@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 
 const API = process.env.REACT_APP_API_URL
   ? `${process.env.REACT_APP_API_URL}/api/game`
-  : "/api/game";
+  : "http://localhost:5000/api/game";
 
 const css = `
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
